@@ -26,8 +26,6 @@ React / Next.js, Docker, AWS, Linux
 
 AFL++, AddressSanitizer, GDB for fuzzing and memory analysis
 
-I build a lot through agentic AI workflows (Claude Code, Codex), backed by tests and review to keep quality high.
-
 ## Beyond code
 
 5x IFSC World Cup climber and former head coach of the University of Utah climbing team, which reached a #1 national ranking in 2023. 3x national champion in RC racing. Bilingual in English and Bulgarian.
